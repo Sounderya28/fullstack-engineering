@@ -358,3 +358,58 @@
 //   () => alert("You agreed."),
 //   () => alert("You canceled the execution."),
 // );
+
+// Basic function practice
+// Focus: Variables, data types, operators, parameters, return values.
+
+// Addition of Two Numbers
+
+// function add(a, b) {
+//   return a + b;
+// }
+
+// let a = +prompt("Enter the first number", 0);
+// let b = +prompt("Enter the second number", 0);
+
+// let result = add(a, b);
+
+// alert(result);
+
+// Simple Interest
+
+// function getSimpleInterest(p, n, r) {
+//   return (p * n * r) / 100;
+// }
+
+// let p = +prompt("Enter a principal amount", 0);
+// let r = +prompt("Enter interest amount in percentage", 0);
+// let n = +prompt("Enter the number of years", 0);
+
+// let result = getSimpleInterest(p, n, r);
+// alert(result);
+
+// Area of a Triangle
+
+// function area(base, height) {
+//   return (base * height) / 2;
+// }
+
+// let b = +prompt("Enter the base value of a triangle", 0);
+// let h = +prompt("Enter the height value of a triangle", 0);
+
+// let result = area(b, h);
+// alert(result);
+
+// Swap two numbers
+
+// function swap(num1, num2) {
+//   let temp = num1;
+//   num1 = num2;
+//   num2 = temp;
+//   alert(num1 + "and" + num2);
+// }
+
+// let n1 = +prompt("Enter the first number", 0);
+// let n2 = +prompt("Enter the second number", 0);
+
+// swap(n1, n2);
