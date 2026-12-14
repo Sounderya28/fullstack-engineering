@@ -413,3 +413,23 @@
 // let n2 = +prompt("Enter the second number", 0);
 
 // swap(n1, n2);
+
+// Conditional statements inside functions
+// Even or Odd
+
+// let even = function (num) {
+//   if (num === null || num.trim() === "") {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   let number = +num;
+//   if (isNaN(number)) {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   if (number % 2 === 0) alert(`${number} is an even number`);
+//   else alert(`${number} is an odd number`);
+// };
+
+// let number = prompt("Enter a number");
+// even(number);
