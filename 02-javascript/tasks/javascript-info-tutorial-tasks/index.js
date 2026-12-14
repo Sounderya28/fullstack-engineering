@@ -431,5 +431,66 @@
 //   else alert(`${number} is an odd number`);
 // };
 
-// let number = prompt("Enter a number");
+// let number = prompt("Enter a number",0);
 // even(number);
+
+// Positive, Negative or Zero
+
+// let positive = function (num) {
+//   if (num === null || num.trim() === "") {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   let temp = +num;
+//   if (isNaN(temp)) {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   if (temp > 0) {
+//     alert(`${temp} is positive`);
+//   } else if (temp < 0) {
+//     alert(`${temp} is negative`);
+//   } else {
+//     alert(`${temp} is zero`);
+//   }
+// };
+
+// let number = prompt("Enter a number", 0);
+// positive(number);
+
+// Largest of Three Numbers
+
+// let Largest = function (num1, num2, num3) {
+//   if (
+//     num1 === null ||
+//     num2 === null ||
+//     num3 === null ||
+//     num1.trim() === "" ||
+//     num2.trim() === "" ||
+//     num3.trim() === ""
+//   ) {
+//     alert("Enter the valid numbers");
+//     return;
+//   }
+//   let temp1 = +num1;
+//   let temp2 = +num2;
+//   let temp3 = +num3;
+
+//   if (isNaN(temp1) || isNaN(temp2) || isNaN(temp3)) {
+//     alert("Enter the valid numbers");
+//     return;
+//   }
+//   if (temp1 >= temp2 && temp1 >= temp3) {
+//     alert(`${num1} is the largest number`);
+//   } else if (temp2 >= temp1 && temp2 >= temp3) {
+//     alert(`${num2} is the largest number`);
+//   } else {
+//     alert(`${num3} is the largest number`);
+//   }
+// };
+
+// let number1 = prompt("Enter the first number");
+// let number2 = prompt("Enter the second number");
+// let number3 = prompt("Enter the third number");
+
+// Largest(number1, number2, number3);
