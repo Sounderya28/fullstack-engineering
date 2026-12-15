@@ -494,3 +494,51 @@
 // let number3 = prompt("Enter the third number");
 
 // Largest(number1, number2, number3);
+
+// Voting Eligibility
+
+// let Voting = function (age) {
+//   if (age === null || age.trim() === "") {
+//     alert("Enter a valid age");
+//     return;
+//   }
+//   let temp = +age;
+//   if (isNaN(temp)) {
+//     alert("Enter a valid age");
+//     return;
+//   }
+//   if (temp >= 18) {
+//     alert(`${age} is eligible for voting`);
+//   } else {
+//     alert(`${age} is not eligible for voting`);
+//   }
+// };
+
+// let input = prompt("Ener an age", 0);
+// Voting(input);
+
+// Login Validation
+
+// let login = function (uname, pass) {
+//   if (
+//     uname === null ||
+//     pass === null ||
+//     uname.trim() === "" ||
+//     pass.trim() === ""
+//   ) {
+//     alert("Enter Username & Password");
+//     return;
+//   }
+//   let userName = "Root";
+//   let password = "root";
+//   if (uname === userName && pass === password) {
+//     alert("Login success");
+//   } else {
+//     alert("Login Failed");
+//   }
+// };
+
+// let userName = prompt("Enter the username", "xxx");
+// let password = prompt("Enter the password", "xxx");
+
+// login(userName, password);
