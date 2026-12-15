@@ -542,3 +542,70 @@
 // let password = prompt("Enter the password", "xxx");
 
 // login(userName, password);
+
+// Function with loops
+// Multiplication Table
+
+// let mul_Table = (num) => {
+//   if (num === null || num.trim() === "") {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   let temp = +num;
+//   if (isNaN(temp)) {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   for (let i = 1; i <= 10; i++) {
+//     alert(i * temp);
+//   }
+// };
+
+// let input = prompt("Enter a number", 0);
+// mul_Table(input);
+
+// Sum of Natural Numbers
+
+// let naturalNum = (num) => {
+//   if (num === null || num.trim() === "") {
+//     return;
+//   }
+//   let temp = +num;
+//   if (!isFinite(temp) || temp % 1 !== 0 || num < 0) {
+//     return;
+//   }
+//   let sum = 0;
+//   for (let i = 1; i <= temp; i++) {
+//     sum += i;
+//   }
+//   return sum;
+// };
+
+// let input = prompt("Enter a number", 0);
+// let result = naturalNum(input);
+// if (result === undefined) {
+//   alert("Enter a valid number");
+// } else alert(result);
+
+// Factorial
+
+// let factorial = (num) => {
+//   if (num === null || num.trim() === "") {
+//     return;
+//   }
+//   let temp = +num;
+//   if (!isFinite(temp) || temp < 0 || temp % 1 !== 0) {
+//     return;
+//   }
+//   let result = 1;
+//   for (let i = temp; i >= 1; i--) {
+//     result *= i;
+//   }
+//   return result;
+// };
+
+// let input = prompt("Enter a number", 0);
+// let result = factorial(input);
+// if (result === undefined) {
+//   alert("Enter a valid number");
+// } else alert(result);
