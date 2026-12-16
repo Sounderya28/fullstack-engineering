@@ -640,3 +640,88 @@
 // if (output === undefined) {
 //   alert("Enter a valid number");
 // } else alert(output);
+
+// Count Digits
+
+// let countDigits = (num) => {
+//   if (num === null || num.trim() === "") {
+//     return;
+//   }
+//   let temp = +num;
+//   if (!isFinite(temp) || temp % 1 !== 0) {
+//     return;
+//   }
+//   let sum = 0;
+//   if (temp < 0) {
+//     temp = -temp;
+//   }
+//   do {
+//     sum += 1;
+//     temp = Math.trunc(temp / 10);
+//   } while (temp > 0);
+//   return sum;
+// };
+
+// let number = prompt("Enter a number", 0);
+// let result = countDigits(number);
+// result === undefined ? alert("Enter a valid number") : alert(result);
+
+// Sum of Digits
+
+// let sumOfDigits = (num) => {
+//   if (num === null || num.trim() === "") {
+//     return;
+//   }
+//   let temp = +num;
+//   if (!isFinite(temp) || temp % 1 !== 0) {
+//     return;
+//   }
+
+//   let sum = 0;
+//   if (temp < 0) {
+//     temp = -temp;
+//   }
+//   while (temp > 0) {
+//     sum += temp % 10;
+//     temp = Math.trunc(temp / 10);
+//   }
+
+//   return sum;
+// };
+
+// let input = prompt("Enter a number", 0);
+// let output = sumOfDigits(input);
+// if (output === undefined) {
+//   alert("Enter a valid number");
+// } else alert(output);
+
+// Prime Number
+
+// let primeNumber = (n) => {
+//   if (n === null || n.trim() === "") {
+//     return;
+//   }
+//   let temp = +n;
+//   if (!isFinite(temp) || temp % 1 !== 0) {
+//     return;
+//   }
+//   if (temp <= 1) {
+//     return false;
+//   }
+//   for (let i = 2; i <= temp ** 0.5; i++) {
+//     if (temp % i === 0) {
+//       return false;
+//     }
+//   }
+//   return true;
+// };
+
+// let input = prompt("Enter a number", 0);
+// let output = primeNumber(input);
+// if (output === undefined) {
+//   alert("Enter a valid number");
+// } else if (output) {
+//   alert(`${input} is  a prime number`);
+// } else {
+//   alert(`${input} is not a prime number`);
+// }
