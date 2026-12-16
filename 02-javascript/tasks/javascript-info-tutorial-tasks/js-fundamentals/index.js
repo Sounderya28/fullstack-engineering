@@ -609,3 +609,34 @@
 // if (result === undefined) {
 //   alert("Enter a valid number");
 // } else alert(result);
+
+// Reverse a Number
+
+// let reverse = (num) => {
+//   if (num === null || num.trim() === "") {
+//     return;
+//   }
+//   let temp = +num;
+//   if (!isFinite(temp) || temp % 1 !== 0) {
+//     return;
+//   }
+
+//   let res = 0,
+//     isnegative = false;
+//   if (temp < 0) {
+//     temp = -temp;
+//     isnegative = true;
+//   }
+//   while (temp > 0) {
+//     res = res * 10 + (temp % 10);
+//     temp = Math.trunc(temp / 10);
+//   }
+
+//   return isnegative ? -res : res;
+// };
+
+// let input = prompt("Enter a number", 0);
+// let output = reverse(input);
+// if (output === undefined) {
+//   alert("Enter a valid number");
+// } else alert(output);
