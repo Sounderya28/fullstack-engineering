@@ -725,3 +725,31 @@
 // } else {
 //   alert(`${input} is not a prime number`);
 // }
+
+// Fibonacci Series
+
+// let fibonacci = (limit) => {
+//   if (limit === null || limit.trim() === "") {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   let temp = +limit;
+//   if (!isFinite(temp) || temp % 1 !== 0 || temp < 1) {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   let i,
+//     n1 = 0,
+//     n2 = 1,
+//     n3;
+
+//   for (i = 1; i <= temp; i++) {
+//     alert(n1);
+//     n3 = n1 + n2;
+//     n1 = n2;
+//     n2 = n3;
+//   }
+// };
+
+// let input = prompt("Enter a number", 0);
+// fibonacci(input);
