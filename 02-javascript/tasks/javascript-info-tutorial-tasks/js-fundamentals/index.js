@@ -805,3 +805,32 @@
 
 // Days in a Month
 
+// function calendar(month) {
+//   let temp = +month;
+//   switch (temp) {
+//     case 1:
+//     case 3:
+//     case 5:
+//     case 7:
+//     case 8:
+//     case 10:
+//     case 12:
+//       alert("31 days");
+//       break;
+//     case 4:
+//     case 6:
+//     case 9:
+//     case 11:
+//       alert("30 days");
+//       break;
+//     case 2:
+//       alert("Leap year: 29 days / Not a leap year: 28 days");
+//       break;
+//     default:
+//       alert("Enter a valid number");
+//       break;
+//   }
+// }
+
+// let input = prompt("Enter a month number", 0);
+// calendar(input);
