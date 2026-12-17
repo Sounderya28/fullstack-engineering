@@ -753,3 +753,84 @@
 
 // let input = prompt("Enter a number", 0);
 // fibonacci(input);
+
+// Combining multiple concepts
+// Calculator
+
+// function calculator(num1, num2, op) {
+//   if (
+//     num1 === null ||
+//     num2 === null ||
+//     num1.trim() === "" ||
+//     num2.trim() === ""
+//   ) {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   let n1 = +num1,
+//     n2 = +num2;
+//   if (!isFinite(n1) || !isFinite(n2)) {
+//     alert("Enter a valid number");
+//     return;
+//   }
+//   switch (op) {
+//     case "+":
+//       return n1 + n2;
+//     case "-":
+//       return n1 - n2;
+//     case "*":
+//       return n1 * n2;
+//     case "/":
+//       if (n1 === 0 && n2 === 0) {
+//         alert("0/0 is not a valid operation");
+//         return;
+//       } else if (n2 === 0) {
+//         alert("Division by zero leads to infinity");
+//         return;
+//       }
+//       return n1 / n2;
+//     default:
+//       alert("Enter a valid operator");
+//       return;
+//   }
+// }
+
+// let number1 = prompt("Enter first number", 0);
+// let number2 = prompt("Enter second number", 0);
+// let operator = prompt("Enter an operator to perform calculation (+/-/*//");
+// let result = calculator(number1, number2, operator);
+// if (result !== undefined) {
+//   alert(result);
+// }
+
+// Days in a Month
+
+// function calendar(month) {
+//   let temp = +month;
+//   switch (temp) {
+//     case 1:
+//     case 3:
+//     case 5:
+//     case 7:
+//     case 8:
+//     case 10:
+//     case 12:
+//       alert("31 days");
+//       break;
+//     case 4:
+//     case 6:
+//     case 9:
+//     case 11:
+//       alert("30 days");
+//       break;
+//     case 2:
+//       alert("Leap year: 29 days / Not a leap year: 28 days");
+//       break;
+//     default:
+//       alert("Enter a valid number");
+//       break;
+//   }
+// }
+
+// let input = prompt("Enter a month number", 0);
+// calendar(input);
