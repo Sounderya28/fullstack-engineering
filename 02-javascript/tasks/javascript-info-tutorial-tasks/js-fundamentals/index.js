@@ -834,3 +834,52 @@
 
 // let input = prompt("Enter a month number", 0);
 // calendar(input);
+
+// Default Username
+
+// let userName = (input) => {
+//   return (input ?? "").trim() || "Guest";
+// };
+
+// let name = prompt("Enter a username");
+// let result = userName(name);
+// alert(result);
+
+// ATM Withdrawal
+
+// function atm(balance, withdraw) {
+//   if (
+//     balance === null ||
+//     withdraw === null ||
+//     balance.trim() === "" ||
+//     withdraw.trim() === ""
+//   ) {
+//     alert("Enter the valid amounts for withdraw and for balance");
+//     return;
+//   }
+//   let temp_balance = +balance,
+//     temp_withdraw = +withdraw;
+
+//   if (
+//     !isFinite(temp_balance) ||
+//     !isFinite(temp_withdraw) ||
+//     temp_balance < 0 ||
+//     temp_withdraw <= 0
+//   ) {
+//     alert("Enter the valid amounts for withdraw and for balance");
+//     return;
+//   }
+
+//   if (temp_balance < temp_withdraw) {
+//     alert("U have no sufficient balance to withdraw the amount");
+//     return;
+//   } else {
+//     alert("Withdrawal success");
+//     return;
+//   }
+// }
+
+// let balance = prompt("Enter the balance amount", 0);
+// let withdraw = prompt("Enter the withdraw amount", 0);
+
+// atm(balance, withdraw);
