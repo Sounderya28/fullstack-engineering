@@ -38,8 +38,6 @@ alert(sum);
 
 // Multiply numeric property values by 2
 
-// before the call
-
 function multiplyNumeric(menu) {
   for (key in menu) {
     if (typeof menu[key] === "number") {
@@ -56,3 +54,22 @@ let menu = {
 };
 
 multiplyNumeric(menu);
+
+// Create a caluclator
+
+let calculator = {
+  read() {
+    this.a = +prompt("Enter the number a", 0);
+    this.b = +prompt("Enter the number b", 0);
+  },
+  sum() {
+    return this.a + this.b;
+  },
+  mul() {
+    return this.a * this.b;
+  },
+};
+
+calculator.read();
+alert(calculator.sum());
+alert(calculator.mul());
