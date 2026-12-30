@@ -157,3 +157,49 @@ console.log(employee === employee3);
 console.log(employee.address === employee2.address);
 console.log(employee.address === employee3.address);
 console.log(employee.updateSalary === employee2.updateSalary);
+
+// Shopping Cart Management
+
+("use strict");
+
+let cart = {
+  customer: "John",
+  total: 0,
+  itemCount: 0,
+  discount: 0,
+
+  addItem(price, quantity) {
+    this.total += price * quantity;
+    this.itemCount += quantity;
+    return this;
+  },
+  removeItem(price, quantity) {
+    this.total -= price * quantity;
+    this.itemCount -= quantity;
+    return this;
+  },
+  applyDiscount(percentage) {
+    this.discount = percentage;
+    return this;
+  },
+  getFinalAmount() {
+    return this.total - (this.total * this.discount) / 100;
+  },
+  showDetails() {
+    console.log("Customer:", this.customer);
+    console.log("Total Items:", this.itemCount);
+    console.log("Total Amount:", this.total);
+    console.log("Discount:", this.discount, "%");
+    console.log("Final Amount", this.getFinalAmount());
+  },
+};
+
+cart
+  .addItem(500, 2)
+  .addItem(200, 3)
+  .removeItem(500, 1)
+  .applyDiscount(10)
+  .showDetails();
+
+let amount = cart.getFinalAmount();
+console.log("Amount to Pay:", amount);
