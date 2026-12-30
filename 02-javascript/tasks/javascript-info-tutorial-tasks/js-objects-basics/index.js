@@ -73,3 +73,87 @@ let calculator = {
 calculator.read();
 alert(calculator.sum());
 alert(calculator.mul());
+
+// Student Profile Management
+
+("use strict");
+
+let student = {
+  name: "John",
+  age: 21,
+  course: "JavaScript",
+  marks: 75,
+  updateMarks(newMarks) {
+    this.marks = newMarks;
+  },
+  updateCourse(newCourse) {
+    this.course = newCourse;
+  },
+  getDetails() {
+    console.log("Name:", this.name);
+    console.log("Age:", this.age);
+    console.log("Course:", this.course);
+    console.log("Marks:", this.marks);
+    console.log("");
+  },
+};
+
+student.getDetails();
+student.updateMarks(90);
+student.updateCourse("Full Stack Development");
+student.getDetails();
+
+// Employee Profile Management
+
+("use strict");
+
+let employee = {
+  name: "John",
+  salary: 30000,
+  department: "Development",
+  address: {
+    city: "Chennai",
+    pincode: 600001,
+  },
+  updateSalary(newSalary) {
+    this.salary = newSalary;
+  },
+  updateCity(newCity) {
+    this.address.city = newCity;
+  },
+  getDetails() {
+    console.log(
+      this.name,
+      this.salary,
+      this.department,
+      this.address.city,
+      this.address.pincode,
+    );
+  },
+};
+
+let employee2 = Object.assign({}, employee);
+let employee3 = employee;
+
+employee2.name = "David";
+employee2.updateSalary(40000);
+employee2.updateCity("Bangalore");
+
+employee.getDetails();
+employee2.getDetails();
+employee3.getDetails();
+
+employee2.address = Object.assign({}, employee2.address);
+
+employee3.updateSalary(50000);
+employee2.updateCity("Hyderabad");
+
+employee.getDetails();
+employee2.getDetails();
+employee3.getDetails();
+
+console.log(employee === employee2);
+console.log(employee === employee3);
+console.log(employee.address === employee2.address);
+console.log(employee.address === employee3.address);
+console.log(employee.updateSalary === employee2.updateSalary);
