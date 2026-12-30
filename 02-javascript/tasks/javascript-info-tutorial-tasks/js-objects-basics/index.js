@@ -203,3 +203,69 @@ cart
 
 let amount = cart.getFinalAmount();
 console.log("Amount to Pay:", amount);
+
+// Bank Account Management System
+
+("use strict");
+
+let account = {
+  name: "John",
+  balance: 1000,
+  details: {
+    transactions: 0,
+  },
+  deposit(amount) {
+    this.balance += amount;
+    this.details.transactions += 1;
+    return this;
+  },
+  withdraw(amount) {
+    this.balance -= amount;
+    this.details.transactions += 1;
+    return this;
+  },
+  getSummary() {
+    return () => {
+      console.log(this.name, this.balance, this.details.transactions);
+      return this;
+    };
+  },
+};
+
+let account2 = Object.assign({}, account);
+
+account2.name = "David";
+account2.balance = 2000;
+account2.details = Object.assign({}, account.details);
+
+let first = account.getSummary();
+let second = account2.getSummary();
+let third = first;
+
+account.deposit(500).withdraw(200);
+account2.deposit(1000);
+first();
+second();
+third();
+
+let manager = {
+  name: "Kumar",
+  balance: 5000,
+  details: {
+    transactions: 0,
+  },
+  deposit: account.deposit,
+  show: second,
+};
+
+manager.deposit(500).show();
+console.log(manager.balance, manager.details.transactions);
+first().deposit(100);
+first();
+
+console.log(first === third);
+console.log(first === second);
+console.log(first === account.getSummary());
+console.log(account.deposit === manager.deposit);
+console.log(account.details === account2.details);
+console.log(first() === account);
