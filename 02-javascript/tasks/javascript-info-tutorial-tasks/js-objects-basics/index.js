@@ -269,3 +269,116 @@ console.log(first === account.getSummary());
 console.log(account.deposit === manager.deposit);
 console.log(account.details === account2.details);
 console.log(first() === account);
+
+// Library Management System
+
+("use strict");
+
+let categoryKey = "category";
+
+let library = {
+  name: "Central Library",
+  [categoryKey]: "Technology",
+  books: {
+    JavaScript: 5,
+    HTML: 3,
+    CSS: 2,
+  },
+  stats: {
+    borrowed: 0,
+    returned: 0,
+  },
+  addBook(bookName, quantity) {
+    if (bookName in this.books) {
+      this.books[bookName] += quantity;
+    } else {
+      this.books[bookName] = quantity;
+    }
+    return this;
+  },
+  borrowBook(bookName, quantity) {
+    this.books[bookName] -= quantity;
+    this.stats.borrowed += quantity;
+    return this;
+  },
+  returnBook(bookName, quantity) {
+    this.books[bookName] += quantity;
+    this.stats.returned += quantity;
+    return this;
+  },
+  getBookCount(bookName) {
+    return this.books[bookName];
+  },
+  getTotalBooks() {
+    let totalqty = 0;
+    for (let book in this.books) {
+      totalqty += this.books[book];
+    }
+    return totalqty;
+  },
+  getReporter() {
+    return () => {
+      console.log(
+        this.name,
+        this.getTotalBooks(),
+        this.stats.borrowed,
+        this.stats.returned,
+      );
+      return this;
+    };
+  },
+};
+
+let branch = Object.assign({}, library);
+branch.name = "Branch Library";
+branch[categoryKey] = "Programming";
+branch.stats = Object.assign({}, library.stats);
+
+let report1 = library.getReporter();
+let report2 = branch.getReporter();
+let report3 = report1;
+
+library.addBook("Python", 4).borrowBook("JavaScript", 2).returnBook("HTML", 1);
+branch.borrowBook("CSS", 1).addBook("JavaScript", 2);
+
+report1();
+report2();
+
+branch.books = Object.assign({}, library.books);
+
+branch.borrowBook("Python", 3);
+library.addBook("CSS", 2);
+report1();
+report2();
+report3();
+
+let mobileLibrary = {
+  name: "Mobile Library",
+  books: {
+    JavaScript: 2,
+    HTML: 1,
+  },
+  stats: {
+    borrowed: 0,
+    returned: 0,
+  },
+  addBook: library.addBook,
+  getTotalBooks: library.getTotalBooks,
+  show: report2,
+};
+
+mobileLibrary.addBook("CSS", 3).show();
+console.log(mobileLibrary.getTotalBooks());
+report1().borrowBook("JavaScript", 1);
+report1();
+console.log(branch.getBookCount("JavaScript"));
+
+console.log(library === branch);
+console.log(library.books === branch.books);
+console.log(library.stats === branch.stats);
+console.log(library.addBook === branch.addBook);
+console.log(library.addBook === mobileLibrary.addBook);
+console.log(report1 === report2);
+console.log(report1 === report3);
+console.log(report1 === library.getReporter());
+console.log(report2() === branch);
