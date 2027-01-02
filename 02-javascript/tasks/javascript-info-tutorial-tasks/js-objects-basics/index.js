@@ -382,3 +382,43 @@ console.log(report1 === report2);
 console.log(report1 === report3);
 console.log(report1 === library.getReporter());
 console.log(report2() === branch);
+
+// Constructor, operator "new"
+// Create new Calculator
+
+function Calculator() {
+  this.read = function () {
+    this.a = +prompt("a?", 0);
+    this.b = +prompt("b?", 0);
+  };
+
+  this.sum = function () {
+    return this.a + this.b;
+  };
+  this.mul = function () {
+    return this.a * this.b;
+  };
+}
+
+let calculatorA = new Calculator();
+calculatorA.read();
+
+alert("Sum=" + calculatorA.sum());
+alert("Mul=" + calculatorA.mul());
+
+// Create new Accumulator
+
+function Accumulator(startingValue) {
+  this.value = startingValue;
+  this.read = function () {
+    this.num = +prompt("How much to add?", 0);
+    this.value += this.num;
+  };
+}
+
+let accumulator = new Accumulator(1); // initial value 1
+
+accumulator.read(); // adds the user-entered value
+accumulator.read(); // adds the user-entered value
+
+alert(accumulator.value); // shows the sum of these values
